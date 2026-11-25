@@ -10,6 +10,7 @@ ln -sn $(pwd)/prompts       $HOME/.prompts
 
 mkdir -p $HOME/.config
 ln -s $(pwd)/.config/nvim  $HOME/.config
+ln -s $(pwd)/.config/karabiner $HOME/.config
 
 mkdir -p $HOME/.copilot
 ln -sf $(pwd)/copilot/copilot-instructions.md $HOME/.copilot/copilot-instructions.md
