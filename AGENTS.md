@@ -49,8 +49,8 @@ This is a set of instructions for how I like to work with agents :).
   square brackets ( [topic-name] ) at the start of its section. Reuse the same
   label for the same topic in later turns and in notes, so either of us can
   answer point by point by label.
-- Labels and evidence don't count against brevity limits. Keep the prose around
-  them tight, but don't drop or compress them to save words.
+- Verify thoroughly, report briefly. Lead with the answer; put evidence on one line per
+  claim (what I ran or read). Only expand when asked.
 - A question mid-task means answer it, then wait.
 
 ## Modes of engagement
