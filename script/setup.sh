@@ -13,7 +13,7 @@ ln -s $(pwd)/.config/nvim  $HOME/.config
 ln -s $(pwd)/.config/karabiner $HOME/.config
 
 mkdir -p $HOME/.copilot
-ln -sf $(pwd)/copilot/copilot-instructions.md $HOME/.copilot/copilot-instructions.md
+ln -sf $(pwd)/AGENTS.md $HOME/.copilot/copilot-instructions.md
 
 mkdir -p $HOME/.pi/agent
 ln -sf $(pwd)/AGENTS.md $HOME/.pi/agent/AGENTS.md
