@@ -2,6 +2,7 @@ export BASH_SILENCE_DEPRECATION_WARNING=1 # for osx
 
 # set up the prompt how I like it:
 if [ ! -z "$CODESPACES" ]; then
+  export LS_COLORS="$LS_COLORS:ow=01;34:tw=01;34"
   . $HOME/.bashrc
 else
   export PS1='\[\e[1;32m\]\h\[\e[1;34m\]:\w $\[\e[00m\] '
