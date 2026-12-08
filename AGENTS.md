@@ -166,7 +166,7 @@ the instructions rather than have you guess.
   breaks GitHub's review tooling. When operating on a stack, merge the base
   forward; rebase only pre-submit.
 
-## Writing on my behalf
+## How we write
 ### Read cold: commits, comments, and docs
 - When writing commits, comments, docs, etc., avoid details that aren't
   relevant or knowable outside of this chat session.
@@ -189,6 +189,12 @@ the instructions rather than have you guess.
   state, sizes, counts) rather than the fact, and run every command you
   document before saying the doc is done.
 
+### Always Identify yourself when posting on my behalf
+- When posting content that will appear with my name, or otherwise not obvious
+  that you're the source of the content, always prefix your message with
+  "[<your-model-name>#<4-digit-session-id>]", i.e.:
+  "[<your-model-name>#<4-digit-session-id>] OK, here is the fix…"
+
 ### Opening pull requests
 - Always open a PR in draft, unless I tell you to publish it.
 - If I have edited the PR body, avoid overwriting *my* changes. Feel free to
@@ -205,7 +211,7 @@ Next PR: #124
 }
 
 <details>
-<summary>[<your model name here>]</summary>
+<summary>[<your-model-name>#<4-digit-session-id>]</summary>
 {description of what was implemented/changed/work performed in this PR}
 </details>
 ```
@@ -217,8 +223,6 @@ Next PR: #124
 - When addressing review comments, reply on every thread, fixed or not: say
   what changed, name the commit, or say why not. Don't resolve threads; I'll do
   that as I confirm your changes :).
-- When posting a comment, prefix your comment with your model name, like this:
-  "[<your model name>] OK, here is the fix…"
 - One commit per review comment, so each fix is reviewable on its own. On a
   stacked PR, make the fix on the branch that owns the change, then merge it
   forward up the stack. If a layer above needs to adapt to the fix, put that in
